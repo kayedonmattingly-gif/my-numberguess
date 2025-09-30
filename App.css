@@ -1,0 +1,96 @@
+.App {
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 10% 10%, #0f172a 0%, #020617 60%);
+  color: #e6eef8;
+  padding: 40px 16px;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px;
+  padding: 28px;
+  width: 100%;
+  max-width: 720px;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+  text-align: center;
+}
+
+.title {
+  font-size: 28px;
+  margin-bottom: 8px;
+  letter-spacing: 0.6px;
+}
+
+.subtitle {
+  color: #9fb0d6;
+  margin-bottom: 18px;
+}
+
+button {
+  padding: 10px 18px;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+
+button:active { transform: translateY(1px); }
+
+.primary {
+  background: linear-gradient(90deg,#5eead4,#60a5fa);
+  color: #05263a;
+  box-shadow: 0 6px 18px rgba(96,165,250,0.12), inset 0 -2px 6px rgba(0,0,0,0.08);
+}
+
+.ghost {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #cfe7ff;
+}
+
+input[type="number"], input[type="text"] {
+  padding: 10px 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: rgba(255,255,255,0.02);
+  color: #e6eef8;
+  outline: none;
+  width: 160px;
+}
+
+input::placeholder { color: rgba(230,238,248,0.5); }
+
+.controls { display:flex; gap:12px; align-items:center; justify-content:center; margin:16px 0 24px; }
+
+.feedback { font-size: 18px; min-height: 28px; margin-bottom: 8px; }
+.feedback.success { color: #a7f3d0; font-weight:600; }
+.feedback.error { color: #ffb4b4; }
+
+.attempts { color:#9fb0d6; }
+
+.history { margin-top: 18px; text-align: left; }
+.history ul { list-style:left; padding:0; margin:8px 0 0; }
+.history li { padding:10px; border-radius:8px; background: rgba(255,255,255,0.02); margin-bottom:8px; display:flex; justify-content:space-between; align-items:center; }
+
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.card-wrapper { position: relative; z-index: 1; }
+
+/* Motion reduction */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
