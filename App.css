@@ -4,7 +4,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: radial-gradient(circle at 10% 10%, #0f172a 0%, #020617 60%);
+  background: radial-gradient(circle at 10% 10%, #909ec0 0%, #535b7a 60%);
   color: #e6eef8;
   padding: 40px 16px;
 }
